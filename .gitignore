@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+kaggle.json
+*.pdf
+datasets/
+data/
+runs/
+# model weights: keep out of git (use Hugging Face Hub / Git LFS), but keep folder
+models/*
+!models/.gitkeep
